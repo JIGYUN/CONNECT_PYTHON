@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0d290c096468e66e8ba33a25bfeb9c4a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_0d290c096468e66e8ba33a25bfeb9c4a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0d290c096468e66e8ba33a25bfeb9c4a = L.map(
+                "map_0d290c096468e66e8ba33a25bfeb9c4a",
+                {
+                    center: [37.558, 126.98515],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b9ee04c7b4449f0b80a880a1c2ee7395 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b9ee04c7b4449f0b80a880a1c2ee7395.addTo(map_0d290c096468e66e8ba33a25bfeb9c4a);
+        
+    
+            var marker_cluster_e10b201519fe039d47481a1a36373ad8 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_3b2d2b6566b0f81a9844ec13b61bfd65 = L.marker(
+                [37.542, 126.955],
+                {
+}
+            ).addTo(marker_cluster_e10b201519fe039d47481a1a36373ad8);
+        
+    
+        var popup_c626b0803351be262da8af959f56cf51 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_97cb9dcdc340ce62ffa280d20763aa8e = $(`<div id="html_97cb9dcdc340ce62ffa280d20763aa8e" style="width: 100.0%; height: 100.0%;"><b>을밀대</b><br/>서울 마포구 숭문길 24<br/>서울특별시 마포구 대흥동<br/>프로그램: choizaroad / 회차: S2E03<br/>전화: nan<br/><a href='https://sample' target='_blank'>출처 링크</a></div>`)[0];
+                popup_c626b0803351be262da8af959f56cf51.setContent(html_97cb9dcdc340ce62ffa280d20763aa8e);
+            
+        
+
+        marker_3b2d2b6566b0f81a9844ec13b61bfd65.bindPopup(popup_c626b0803351be262da8af959f56cf51)
+        ;
+
+        
+    
+    
+            marker_3b2d2b6566b0f81a9844ec13b61bfd65.bindTooltip(
+                `<div>
+                     을밀대
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ef78118ab5bb7e6d875e0297254f57f5 = L.marker(
+                [37.574, 127.0153],
+                {
+}
+            ).addTo(marker_cluster_e10b201519fe039d47481a1a36373ad8);
+        
+    
+        var popup_806d9e646fd03fa23b7920e34c900751 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5ac4cc6ac643dc8304c0bc73da424db8 = $(`<div id="html_5ac4cc6ac643dc8304c0bc73da424db8" style="width: 100.0%; height: 100.0%;"><b>진옥화할매닭한마리</b><br/>서울 종로구 종로40가길 18<br/>서울특별시 종로구 종로5가<br/>프로그램: sungsikyung / 회차: E112<br/>전화: 02-2275-9666<br/><a href='https://sample' target='_blank'>출처 링크</a></div>`)[0];
+                popup_806d9e646fd03fa23b7920e34c900751.setContent(html_5ac4cc6ac643dc8304c0bc73da424db8);
+            
+        
+
+        marker_ef78118ab5bb7e6d875e0297254f57f5.bindPopup(popup_806d9e646fd03fa23b7920e34c900751)
+        ;
+
+        
+    
+    
+            marker_ef78118ab5bb7e6d875e0297254f57f5.bindTooltip(
+                `<div>
+                     진옥화할매닭한마리
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            marker_cluster_e10b201519fe039d47481a1a36373ad8.addTo(map_0d290c096468e66e8ba33a25bfeb9c4a);
+        
+</script>
+</html>
